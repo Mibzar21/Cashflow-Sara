@@ -1,0 +1,9 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Files to ignore
+resumen.txt
